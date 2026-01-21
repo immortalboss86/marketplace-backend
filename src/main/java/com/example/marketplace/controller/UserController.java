@@ -56,6 +56,7 @@ public class UserController {
                 ));
     }
 
+    @PutMapping("/{id}")
     public UserResponseDto update(@PathVariable Long id,
                                   @Valid @RequestBody UserUpdateRequestDto request) {
         User user = userService.update(id,
